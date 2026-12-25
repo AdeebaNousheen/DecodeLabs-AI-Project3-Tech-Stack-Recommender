@@ -182,9 +182,9 @@ It provides a practical introduction to text processing, similarity measurement 
 ---
 
 <p align="center">
-  💜 <b>DecodeLabs AI Internship | Project 3</b> 💜
+  💜 <b>Developed by Adeeba Nousheen</b> 💜
   <br/>
-  <b>Tech Stack Recommender</b>
+  🏢 DecodeLabs AI Internship | Project 3
   <br/>
   ✨ Explore • Learn • Recommend • Grow ✨
 </p>
